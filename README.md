@@ -18,14 +18,12 @@ CVA6 is an open-source, 64-bit RISC-V application-class processor developed by t
 
 The processor consists of interconnected functional units responsible for instruction execution, memory access, control, and data processing.
 
-details
-summaryProcessor Architecturesummary
+###Processor Architecture
 
 ![CVA6 Architecture](docs/ariane_overview.drawio.png)
 
 Block-level architecture of the CVA6 RISC-V processor.
 
-details
 
 ## Design Features
 ### Processor Configuration
@@ -80,7 +78,7 @@ The CVA6 processor was also explored using the GPDK45 45nm generic technology pl
 
  Floorplan  Cell Placement 
 ------
- ![GPDK45 Floorplan](docsgpdk45_floorplan.png)  ![GPDK45 Placement](docsgpdk45_placement.png) 
+ ![GPDK45 Floorplan](docs/45_nm/layout.png)  ![GPDK45 Placement](docsgpdk45_placement.png) 
 
 ### Routed Layout
 
